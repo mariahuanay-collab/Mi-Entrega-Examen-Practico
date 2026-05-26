@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <title>Caso 1 - Tabla de Evaluaciones</title>
+    <style>
+        table {
+            border-collapse: collapse; 
+            width: 70%;
+            font-family: Times New Roman;
+            margin-top: 15px;
+            }
+
+        th, td {
+            border: 2px solid #ccc; 
+            padding: 10px;
+            text-align: left;
+           }
+
+        .aprobado {
+            background-color: green;
+            color: white;
+          }
+
+        .suspendido {
+            background-color: red;
+            color: white;
+         }
+
+        h2 { font-family: serif; }
+    </style>
+</head>
+<body>
+
+    <h2>TABLA DE EVALUACIONES</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2"></th>
+                <th colspan="2">1ª Eval</th>
+                <th colspan="2">2ª Eval</th>
+                <th colspan="2">3ª Eval</th>
+            </tr>
+            <tr>
+                <th class="aprobado">Aprobados</th>
+                <th class="suspendido">Suspendidos</th>
+                <th class="aprobado">Aprobados</th>
+                <th class="suspendido">Suspendidos</th>
+                <th class="aprobado">Aprobados</th>
+                <th class="suspendido">Suspendidos</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr>
+                <td>Informática</td>
+                <td>20</td>
+                <td>2</td>
+                <td>19</td>
+                <td>3</td>
+                <td>22</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Matemáticas</td>
+                <td>10</td>
+                <td>12</td>
+                <td>15</td>
+                <td>7</td>
+                <td>12</td>
+                <td>10</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

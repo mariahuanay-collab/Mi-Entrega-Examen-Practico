@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Caso 2 - Horario Semestral</title>
+    <style>
+        table {
+            border-collapse: collapse; 
+            width: 80%;
+            margin: 20px auto;
+            font-family: Times New Roman;
+        }
+
+        th, td {
+            border: 2px solid #999;
+            padding: 15px;
+            text-align: left;
+            height: 40px;
+        }
+
+        th { background-color: #f2f2f2;}
+        h2 { font-family: "Times New Roman", serif; margin-left: 5%;}
+        .matematicas { background-color: red; color: black; }
+        .lengua { background-color: chocolate; color: black;}
+        .informatica { background-color: yellow; color: black;}
+        .efisica { background-color: pink; color: black;}
+        
+        .recreo {
+            background-color: green;
+            color: black;
+            text-align: left;
+        }
+
+        .musica, .ingles, .valenciano { background-color: transparent; }
+    </style>
+</head>
+<body>
+
+    <h2>HORARIO SEMESTRAL</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Horas</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>8:00-9:00</td>
+                <td class="matematicas" rowspan="2">Matemáticas</td>
+                <td class="lengua">Lengua</td>
+                <td>Música</td>
+                <td></td>
+                <td class="matematicas" rowspan="2">Matemáticas</td>
+            </tr>
+            <tr>
+                <td>9:00-10:00</td>
+                <td>Inglés</td>
+                <td>Inglés</td>
+                <td class="efisica">E.Fisica</td>
+            </tr>
+            <tr>
+                <td>10:00-10:30</td>
+                <td class="recreo" colspan="5">Recreo</td>
+            </tr>
+            <tr>
+                <td>10:30-11:30</td>
+                <td class="efisica">E.Fisica</td>
+                <td>Valenciano</td>
+                <td class="lengua" rowspan="2">Lengua</td>
+                <td class="informatica">Informática</td>
+                <td>Inglés</td>
+            </tr>
+            <tr>
+                <td>12:30-13:30</td>
+                <td>Música</td>
+                <td class="efisica">E.Fisica</td>
+                <td class="matematicas">Matemáticas</td>
+                <td class="informatica">Informática</td>
+            </tr>
+            <tr>
+                <td>13:30-14:30</td>
+                <td></td>
+                <td class="informatica">Informática</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
